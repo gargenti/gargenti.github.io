@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 300" preserveAspectRatio="none">
+ <defs>
+  <radialGradient id="light" cy=".59" r=".65">
+   <stop stop-color="#fff5aa" stop-opacity=".85"/>
+   <stop offset=".6" stop-color="#ffd185" stop-opacity=".24"/>
+   <stop offset="1" stop-color="#411325" stop-opacity=".32"/>
+  </radialGradient>
+  <path id="ray" d="M0 0L-11 -215H11Z"/>
+  <g id="quarter"><use href="#ray"/><use href="#ray" transform="rotate(15)"/><use href="#ray" transform="rotate(30)"/><use href="#ray" transform="rotate(45)"/><use href="#ray" transform="rotate(60)"/><use href="#ray" transform="rotate(75)"/></g>
+  <path id="star" d="M0 -21 Q1 -2 14 0 Q1 1 0 21 Q-1 1 -14 0 Q-1 -2 0 -21Z"/>
+ </defs>
+ <g fill="#ffda91" opacity=".22" transform="translate(100 171)"><use href="#quarter"/><use href="#quarter" transform="rotate(90)"/><use href="#quarter" transform="rotate(180)"/><use href="#quarter" transform="rotate(270)"/></g>
+ <rect width="200" height="300" fill="url(#light)"/>
+ <g fill="#ffecac"><use href="#star" transform="translate(28 61)"/><use href="#star" transform="translate(51 38) scale(.5)"/><use href="#star" transform="translate(166 235) scale(1.2)"/><use href="#star" transform="translate(184 207) scale(.45)"/><use href="#star" transform="translate(165 44) scale(.64)"/><use href="#star" transform="translate(27 251) scale(.52)"/></g>
+</svg>
