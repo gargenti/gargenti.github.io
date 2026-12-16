@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>The Sara Show</title>
+  <defs>
+    <linearGradient id="ink" x2="0" y2="1">
+      <stop stop-color="#c63821"/>
+      <stop offset="1" stop-color="#7b161c"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#ink)" stroke="#ffbf55" stroke-width="4"/>
+  <path fill="#fff4cc" d="M45 23H34v-3q0-4-4-4t-4 4c0 8 20 7 20 22q0 14-16 14T14 41h12q0 6 4 6t4-5c0-8-20-7-20-22Q14 8 30 8q15 0 15 15Z"/>
+  <path fill="#ffbf55" d="m51 24 2 7 6 2-6 2-2 7-2-7-6-2 6-2Z"/>
+</svg>
